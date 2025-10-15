@@ -1,0 +1,254 @@
+[
+  {
+    "name": "Dr. Aarav Mehta",
+    "email": "doctor1@hospital.com",
+    "password": "$2b$10$pxPBynmzu0fUjTByn9eUuOqPk1zxzzQ07pGZfQCM2TV/Eq8J0RZqa",
+    "image": "https://res.cloudinary.com/djp2jaxxh/image/upload/v1760112671/doc15_ll0zdf.png",
+    "speciality": "General Physician",
+    "degree": "MBBS, MD",
+    "experience": "3 years",
+    "about": "Dr. Aarav Mehta is a skilled General Physician known for accurate diagnosis and holistic treatment.",
+    "available": true,
+    "fee": 400,
+    "address": {
+      "line1": "Clinic 1, Sector 3, City Hospital Road",
+      "line2": "Near Metro Station, City 1"
+    },
+    "date": 1739188200000,
+    "slots_booked": {}
+  },
+  {
+    "name": "Dr. Sneha Kapoor",
+    "email": "doctor2@hospital.com",
+    "password": "$2b$10$pxPBynmzu0fUjTByn9eUuOqPk1zxzzQ07pGZfQCM2TV/Eq8J0RZqa",
+    "image": "https://res.cloudinary.com/djp2jaxxh/image/upload/v1760112778/doc10_x2mroa.png",
+    "speciality": "Gynecologist",
+    "degree": "MBBS, MD (Gynecology)",
+    "experience": "5 years",
+    "about": "Dr. Sneha Kapoor specializes in women’s health and maternity care with compassionate support.",
+    "available": true,
+    "fee": 500,
+    "address": {
+      "line1": "Clinic 2, Sector 4, City Hospital Road",
+      "line2": "Near Metro Station, City 2"
+    },
+    "date": 1739188200000,
+    "slots_booked": {}
+  },
+  {
+    "name": "Dr. Neeraj Sharma",
+    "email": "doctor3@hospital.com",
+    "password": "$2b$10$pxPBynmzu0fUjTByn9eUuOqPk1zxzzQ07pGZfQCM2TV/Eq8J0RZqa",
+    "image": "https://res.cloudinary.com/djp2jaxxh/image/upload/v1760112778/doc8_cqx6k9.png",
+    "speciality": "Dermatologist",
+    "degree": "MBBS, MD (Dermatology)",
+    "experience": "6 years",
+    "about": "Dr. Neeraj Sharma is an expert dermatologist offering skincare and cosmetic solutions.",
+    "available": true,
+    "fee": 600,
+    "address": {
+      "line1": "Clinic 3, Sector 5, City Hospital Road",
+      "line2": "Near Metro Station, City 3"
+    },
+    "date": 1739188200000,
+    "slots_booked": {}
+  },
+  {
+    "name": "Dr. Riya Verma",
+    "email": "doctor4@hospital.com",
+    "password": "$2b$10$pxPBynmzu0fUjTByn9eUuOqPk1zxzzQ07pGZfQCM2TV/Eq8J0RZqa",
+    "image": "https://res.cloudinary.com/djp2jaxxh/image/upload/v1760112777/doc11_fgktld.png",
+    "speciality": "Pediatrician",
+    "degree": "MBBS, MD (Pediatrics)",
+    "experience": "7 years",
+    "about": "Dr. Riya Verma provides specialized child healthcare with warmth and care for all ages.",
+    "available": true,
+    "fee": 550,
+    "address": {
+      "line1": "Clinic 4, Sector 6, City Hospital Road",
+      "line2": "Near Metro Station, City 4"
+    },
+    "date": 1739188200000,
+    "slots_booked": {}
+  },
+  {
+    "name": "Dr. Manish Singh",
+    "email": "doctor5@hospital.com",
+    "password": "$2b$10$pxPBynmzu0fUjTByn9eUuOqPk1zxzzQ07pGZfQCM2TV/Eq8J0RZqa",
+    "image": "https://res.cloudinary.com/djp2jaxxh/image/upload/v1760112777/doc12_qpkaom.png",
+    "speciality": "Neurologist",
+    "degree": "MBBS, DM (Neurology)",
+    "experience": "9 years",
+    "about": "Dr. Manish Singh is an expert in treating neurological disorders and brain-related issues.",
+    "available": true,
+    "fee": 700,
+    "address": {
+      "line1": "Clinic 5, Sector 7, City Hospital Road",
+      "line2": "Near Metro Station, City 5"
+    },
+    "date": 1739188200000,
+    "slots_booked": {}
+  },
+  {
+    "name": "Dr. Aisha Khan",
+    "email": "doctor6@hospital.com",
+    "password": "$2b$10$pxPBynmzu0fUjTByn9eUuOqPk1zxzzQ07pGZfQCM2TV/Eq8J0RZqa",
+    "image": "https://res.cloudinary.com/djp2jaxxh/image/upload/v1760112776/doc14_guzvd3.png",
+    "speciality": "Gastroenterologist",
+    "degree": "MBBS, DM (Gastroenterology)",
+    "experience": "8 years",
+    "about": "Dr. Aisha Khan is a gastroenterologist focused on digestive and liver health.",
+    "available": true,
+    "fee": 750,
+    "address": {
+      "line1": "Clinic 6, Sector 8, City Hospital Road",
+      "line2": "Near Metro Station, City 6"
+    },
+    "date": 1739188200000,
+    "slots_booked": {}
+  },
+  {
+    "name": "Dr. Rahul Deshmukh",
+    "email": "doctor7@hospital.com",
+    "password": "$2b$10$pxPBynmzu0fUjTByn9eUuOqPk1zxzzQ07pGZfQCM2TV/Eq8J0RZqa",
+    "image": "https://res.cloudinary.com/djp2jaxxh/image/upload/v1760112775/doc15_z5sgwp.png",
+    "speciality": "General Physician",
+    "degree": "MBBS, MD",
+    "experience": "10 years",
+    "about": "Dr. Rahul Deshmukh has deep experience in diagnosing and treating general ailments.",
+    "available": true,
+    "fee": 500,
+    "address": {
+      "line1": "Clinic 7, Sector 9, City Hospital Road",
+      "line2": "Near Metro Station, City 7"
+    },
+    "date": 1739188200000,
+    "slots_booked": {}
+  },
+  {
+    "name": "Dr. Priya Malhotra",
+    "email": "doctor8@hospital.com",
+    "password": "$2b$10$pxPBynmzu0fUjTByn9eUuOqPk1zxzzQ07pGZfQCM2TV/Eq8J0RZqa",
+    "image": "https://res.cloudinary.com/djp2jaxxh/image/upload/v1760112775/doc4_i5fczc.png",
+    "speciality": "Gynecologist",
+    "degree": "MBBS, MD (Gynecology)",
+    "experience": "11 years",
+    "about": "Dr. Priya Malhotra has a strong background in fertility, pregnancy, and women’s wellness.",
+    "available": true,
+    "fee": 550,
+    "address": {
+      "line1": "Clinic 8, Sector 10, City Hospital Road",
+      "line2": "Near Metro Station, City 8"
+    },
+    "date": 1739188200000,
+    "slots_booked": {}
+  },
+  {
+    "name": "Dr. Arjun Bhatia",
+    "email": "doctor9@hospital.com",
+    "password": "$2b$10$pxPBynmzu0fUjTByn9eUuOqPk1zxzzQ07pGZfQCM2TV/Eq8J0RZqa",
+    "image": "https://res.cloudinary.com/djp2jaxxh/image/upload/v1760112775/doc5_fktc5o.png",
+    "speciality": "Dermatologist",
+    "degree": "MBBS, MD (Dermatology)",
+    "experience": "12 years",
+    "about": "Dr. Arjun Bhatia offers effective skin treatments with advanced dermatological methods.",
+    "available": true,
+    "fee": 600,
+    "address": {
+      "line1": "Clinic 9, Sector 11, City Hospital Road",
+      "line2": "Near Metro Station, City 9"
+    },
+    "date": 1739188200000,
+    "slots_booked": {}
+  },
+  {
+    "name": "Dr. Kavita Joshi",
+    "email": "doctor10@hospital.com",
+    "password": "$2b$10$pxPBynmzu0fUjTByn9eUuOqPk1zxzzQ07pGZfQCM2TV/Eq8J0RZqa",
+    "image": "https://res.cloudinary.com/djp2jaxxh/image/upload/v1760112775/doc6_hsfcpv.png",
+    "speciality": "Pediatrician",
+    "degree": "MBBS, MD (Pediatrics)",
+    "experience": "9 years",
+    "about": "Dr. Kavita Joshi provides expert pediatric care ensuring child wellness and growth.",
+    "available": true,
+    "fee": 700,
+    "address": {
+      "line1": "Clinic 10, Sector 12, City Hospital Road",
+      "line2": "Near Metro Station, City 10"
+    },
+    "date": 1739188200000,
+    "slots_booked": {}
+  },
+  {
+    "name": "Dr. Aditya Nair",
+    "email": "doctor11@hospital.com",
+    "password": "$2b$10$pxPBynmzu0fUjTByn9eUuOqPk1zxzzQ07pGZfQCM2TV/Eq8J0RZqa",
+    "image": "https://res.cloudinary.com/djp2jaxxh/image/upload/v1760112773/doc9_kgpbiy.png",
+    "speciality": "Neurologist",
+    "degree": "MBBS, DM (Neurology)",
+    "experience": "8 years",
+    "about": "Dr. Aditya Nair focuses on treating brain, nerve, and spinal disorders.",
+    "available": true,
+    "fee": 750,
+    "address": {
+      "line1": "Clinic 11, Sector 13, City Hospital Road",
+      "line2": "Near Metro Station, City 11"
+    },
+    "date": 1739188200000,
+    "slots_booked": {}
+  },
+  {
+    "name": "Dr. Tanvi Agarwal",
+    "email": "doctor12@hospital.com",
+    "password": "$2b$10$pxPBynmzu0fUjTByn9eUuOqPk1zxzzQ07pGZfQCM2TV/Eq8J0RZqa",
+    "image": "https://res.cloudinary.com/djp2jaxxh/image/upload/v1759994199/dgqxzt3e0c684pi3zbwa.png",
+    "speciality": "Gastroenterologist",
+    "degree": "MBBS, DM (Gastroenterology)",
+    "experience": "10 years",
+    "about": "Dr. Tanvi Agarwal treats stomach, liver, and digestive system issues with precision.",
+    "available": true,
+    "fee": 800,
+    "address": {
+      "line1": "Clinic 12, Sector 14, City Hospital Road",
+      "line2": "Near Metro Station, City 12"
+    },
+    "date": 1739188200000,
+    "slots_booked": {}
+  },
+  {
+    "name": "Dr. Ishaan Patel",
+    "email": "doctor13@hospital.com",
+    "password": "$2b$10$pxPBynmzu0fUjTByn9eUuOqPk1zxzzQ07pGZfQCM2TV/Eq8J0RZqa",
+    "image": "https://res.cloudinary.com/djp2jaxxh/image/upload/v1759994287/xod33d5vpzxdhdtjyxmq.png",
+    "speciality": "General Physician",
+    "degree": "MBBS, MD",
+    "experience": "11 years",
+    "about": "Dr. Ishaan Patel provides comprehensive care for general illnesses and chronic conditions.",
+    "available": true,
+    "fee": 650,
+    "address": {
+      "line1": "Clinic 13, Sector 15, City Hospital Road",
+      "line2": "Near Metro Station, City 13"
+    },
+    "date": 1739188200000,
+    "slots_booked": {}
+  },
+  {
+    "name": "Dr. Meera Sinha",
+    "email": "doctor14@hospital.com",
+    "password": "$2b$10$pxPBynmzu0fUjTByn9eUuOqPk1zxzzQ07pGZfQCM2TV/Eq8J0RZqa",
+    "image": "https://res.cloudinary.com/djp2jaxxh/image/upload/v1759994582/prffgvqsjoxzgwzaiaaz.png",
+    "speciality": "Gynecologist",
+    "degree": "MBBS, MD (Gynecology)",
+    "experience": "12 years",
+    "about": "Dr. Meera Sinha offers top gynecological care with a focus on preventive women’s health.",
+    "available": true,
+    "fee": 700,
+    "address": {
+      "line1": "Clinic 14, Sector 16, City Hospital Road",
+      "line2": "Near Metro Station, City 14"
+    },
+    "date": 1739188200000,
+    "slots_booked": {}
+  }
+]
