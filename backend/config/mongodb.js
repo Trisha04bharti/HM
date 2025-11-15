@@ -17,7 +17,7 @@ const connectDB = async () => {
 
     await mongoose.connect(`${process.env.MONGODB_URI}/prescripto`, options);
 
-    console.log("✅ Database connected successfully to 'prescripto'");
+    console.log("✅ Database connected successfully to 'we care'");
     
     // Handle connection events
     mongoose.connection.on('error', (err) => {

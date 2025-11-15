@@ -12,7 +12,7 @@ import chatRouter from "./routes/chatRoute.js";
 import dotenv from "dotenv";
 dotenv.config();
 
-console.log("🔍 MONGODB_URI from .env =", JSON.stringify(process.env.MONGODB_URI));
+// console.log("🔍 MONGODB_URI from .env =", JSON.stringify(process.env.MONGODB_URI));
 
 
 // App Config
