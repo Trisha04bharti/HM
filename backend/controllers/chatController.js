@@ -82,7 +82,7 @@ const sendMessage = async (req, res) => {
       .join("\n");
 
     // ✅ Use latest model from your API list (gemini-2.5-pro)
-    const model = genAI.getGenerativeModel({ model: "gemini-2.5-pro" });
+    const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash" });
 
     const prompt = `${SYSTEM_PROMPT}\n\nConversation history:\n${conversationContext}\n\nUser: ${message}\n\nProvide a helpful medical response and suggest the most appropriate doctor from our list (if applicable).\nAssistant:`;
 
